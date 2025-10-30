@@ -1,0 +1,7 @@
+tkinter
+selenium
+beautifulsoup4
+requests
+openai
+webdriver-manager
+pytest
